@@ -1,0 +1,98 @@
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  AL-HARAMAIN EXPRESS — HOW TO ADD PHOTOS
+  No coding needed. Just copy & rename your photos.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1: Open the "images" folder
+STEP 2: Go into the folder for that Ziyarat (e.g. "madina")
+STEP 3: Copy your photo into that folder
+STEP 4: Rename the photo to the exact name listed below
+STEP 5: Done! Open the website and the photo will appear.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MAKKAH → folder: images/makkah/   (already done ✅)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  jabal_thawr.jpg        ← Jabal Thawr
+  jabal_nour.jpg         ← Jabal al-Noor (Cave Hira)
+  jannat_mualla.jpg      ← Jannat ul-Mualla
+  masjid_jinn.jpg        ← Masjid al-Jinn
+  arafat.jpg             ← Mount Arafat & Masjid Nimrah
+  muzdalifah.jpg         ← Muzdalifah
+  mina.jpg               ← Mina
+  masjid_mashar.jpg      ← Masjid al-Mashar al-Haram
+  masjid_khaif.jpg       ← Masjid al-Khaif
+  nehr_zubaida.jpg       ← Nehr Zubaida
+  masjid_shajarah.jpg    ← Masjid Shajarah
+  masjid_fatah.jpg       ← Masjid e Fatah
+  rajhi.jpg              ← Al-Rajhi Mosque
+  ummul_qura.jpg         ← Ummul Qura University
+  arafat_sight.jpg       ← Arafat Sightseeing
+  masjid_ayesha.jpg      ← Masjid Aisha (Miqat)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+MADINAH → folder: images/madina/
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  nabawi.jpg             ← Masjid an-Nabawi
+  jannat_baqi.jpg        ← Jannat al-Baqi
+  uhud.jpg               ← Mount Uhud
+  quba.jpg               ← Masjid Quba
+  qiblatain.jpg          ← Masjid al-Qiblatain
+  saba.jpg               ← Masjid al-Saba (7 Mosques)
+  jummah.jpg             ← Masjid Jummah
+  ghars.jpg              ← Ghars Well
+  salman.jpg             ← Salman al-Farsi Garden
+  dates_market.jpg       ← Madinah Dates Market
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TAIF → folder: images/taif/
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  ibn_abbas.jpg          ← Masjid Abdullah Ibn Abbas
+  addas.jpg              ← Masjid Addas
+  kuh.jpg                ← Masjid Al-Kuh
+  rasool.jpg             ← Masjid Al-Rasool
+  al_hada.jpg            ← Al-Hada Mountain Road
+  al_shafa.jpg           ← Al-Shafa Area
+  rose_gardens.jpg       ← Taif Rose Gardens
+  wadi_mahras.jpg        ← Wadi Mahras
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+BADR → folder: images/badr/
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  battlefield.jpg        ← Badr Battlefield
+  martyrs.jpg            ← Graves of the Martyrs
+  masjid_arish.jpg       ← Masjid al-Arish
+  well.jpg               ← Well of Badr
+  mountain.jpg           ← Badr Mountain View
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+KHYBER → folder: images/khyber/
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  qamus.jpg              ← Qamus Fort
+  ruins.jpg              ← Historic Ruins
+  desert.jpg             ← Desert Landscapes
+  valley.jpg             ← Khaybar Valley
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+JEDDAH → folder: images/jeddah/
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  balad.jpg              ← Al-Balad (Old Jeddah)
+  fountain.jpg           ← King Fahd Fountain
+  corniche.jpg           ← Jeddah Corniche
+  floating_mosque.jpg    ← Al-Rahma Floating Mosque
+  souq.jpg               ← Al-Alawi Souq
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+YANBU → folder: images/yanbu/
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+  beach.jpg              ← Yanbu Beach
+  old_town.jpg           ← Old Yanbu Town
+  corniche.jpg           ← Yanbu Corniche
+  sunset.jpg             ← Red Sea Sunset
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+IMPORTANT TIPS:
+  • Photo format: JPG or JPEG (recommended)
+  • Name must be EXACT — lowercase, no spaces
+  • Keep the folder structure as is — don't move things
+  • To upload to GitHub: upload the whole folder together
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
